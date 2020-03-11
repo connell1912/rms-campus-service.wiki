@@ -7,3 +7,4 @@ The campus service provides services for the training site manager, building man
 
 # How it works!
 ![campus](https://cdn.discordapp.com/attachments/686602349652738048/686659161379176457/unknown.png)
+The Campus service will contain the campuses, building, rooms and amenities. This service will enable a user to add and view the aforementioned infrastructure and resources. 
