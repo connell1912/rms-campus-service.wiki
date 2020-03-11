@@ -6,5 +6,5 @@
 * [RMS Config Service](https://github.com/connell1912/rms-config-service/wiki)
 * [RMS Employee Service](https://github.com/connell1912/rms-employee-service/wiki)
 * [RMS Batch Service](https://github.com/connell1912/rms-batch-service/wiki)
-* [RMS Work Order - Service](https://github.com/connell1912/rms-work-order-service/wiki)
+* [RMS Work Order Service](https://github.com/connell1912/rms-work-order-service/wiki)
 * [RMS Campus Service](https://github.com/connell1912/rms-campus-service/wiki)
